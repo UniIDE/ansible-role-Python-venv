@@ -1,0 +1,6 @@
+---
+- name: Install
+  ansible.builtin.apt:
+    pkg:
+    - python3-venv
+  become: true
